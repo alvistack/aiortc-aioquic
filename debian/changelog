@@ -1,0 +1,5 @@
+python-aioquic (100:1.9.0-1) UNRELEASED; urgency=medium
+
+  * https://github.com/aiortc/aioquic/releases/tag/1.9.0
+
+ -- Wong Hoi Sing Edison <hswong3i@pantarei-design.com>  Sun, 22 Nov 2026 23:54:04 +0800
